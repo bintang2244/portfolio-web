@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark" data-accent="blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio modern Bintang Ahmad — Informatics Student, AI Engineer, Machine Learning, Cyber Security, dan Full Stack Web Developer." />
+  <meta name="theme-color" content="#050816" />
+  <meta property="og:title" content="Bintang Ahmad — Premium Portfolio" />
+  <meta property="og:description" content="Portfolio futuristik dengan project AI, Machine Learning, Cyber Security, dan Web Development." />
+  <meta property="og:type" content="website" />
+  <title>Bintang Ahmad — AI & Full Stack Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-card">
+      <div class="loader-orbit"><span>BA</span></div>
+      <h1>Bintang Ahmad</h1>
+      <p>Building intelligent, secure, and beautiful digital systems.</p>
+      <div class="loader-track"><span id="loaderBar"></span></div>
+      <small id="loaderText">0%</small>
+    </div>
+  </div>
+
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="mouse-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand" aria-label="Bintang Ahmad Home">
+      <span class="brand-mark">BA</span>
+      <span>Bintang</span>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#services">Services</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Open command palette"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark light theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> Informatics Student · AI · Cyber Security</div>
+        <h1>Hi, saya <strong>Bintang Ahmad</strong>.</h1>
+        <h2>Saya membangun <span id="typedText">AI Engineer</span><span class="caret">|</span></h2>
+        <p>Portfolio premium untuk menampilkan karya web, keamanan, computer vision, machine learning, dan eksperimen teknologi yang rapi, cepat, serta interaktif.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects"><i class="fa-solid fa-rocket"></i> View Projects</a>
+          <a class="btn ghost" href="#contact"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+          <button class="btn soft" id="downloadCv"><i class="fa-solid fa-download"></i> Download CV</button>
+        </div>
+        <div class="social-row">
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:bintang@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="profile-shell tilt-card">
+          <div class="profile-glow"></div>
+          <div class="profile-avatar">
+            <span>BA</span>
+            <i class="fa-solid fa-brain floating-icon fi1"></i>
+            <i class="fa-solid fa-shield-halved floating-icon fi2"></i>
+            <i class="fa-solid fa-code floating-icon fi3"></i>
+          </div>
+          <div class="mini-terminal">
+            <div><span class="green">bintang@portfolio</span>:~$ build future</div>
+            <div>status: <span class="blue">online</span> · score: <span class="violet">98</span></div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll</a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-head reveal">
+        <p class="kicker">About</p>
+        <h2>Developer yang suka menggabungkan kecerdasan buatan, keamanan, dan desain produk.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass-card reveal">
+          <h3>Biography</h3>
+          <p>Saya Bintang Ahmad, mahasiswa Informatika yang fokus pada Full Stack Development, Cyber Security, AI, Machine Learning, Computer Vision, dan backend system. Saya suka membuat project yang bukan cuma berjalan, tapi juga terasa premium saat digunakan.</p>
+          <div class="quick-facts">
+            <span><i class="fa-solid fa-location-dot"></i> Indonesia</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> Informatics Student</span>
+            <span><i class="fa-solid fa-bolt"></i> Open for collaboration</span>
+          </div>
+        </div>
+        <div class="stats-grid reveal">
+          <div class="stat-card"><strong data-count="12">0</strong><span>Projects</span></div>
+          <div class="stat-card"><strong data-count="6">0</strong><span>Certificates</span></div>
+          <div class="stat-card"><strong data-count="24">0</strong><span>Repositories</span></div>
+          <div class="stat-card"><strong data-count="18">0</strong><span>Technologies</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-head reveal">
+        <p class="kicker">Skills</p>
+        <h2>Stack yang dipakai untuk membangun web, AI, automation, dan sistem backend.</h2>
+      </div>
+      <div class="skill-layout">
+        <div class="skill-category reveal" data-category="Programming">
+          <h3><i class="fa-solid fa-terminal"></i> Programming</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-tip="AI & automation"><span>Python</span><b style="--w:92%"></b></div>
+            <div class="skill-item" data-tip="Frontend logic"><span>JavaScript</span><b style="--w:88%"></b></div>
+            <div class="skill-item" data-tip="Typed apps"><span>TypeScript</span><b style="--w:78%"></b></div>
+            <div class="skill-item" data-tip="Backend & OOP"><span>Java</span><b style="--w:74%"></b></div>
+          </div>
+        </div>
+        <div class="skill-category reveal" data-category="Framework">
+          <h3><i class="fa-solid fa-layer-group"></i> Framework</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-tip="Modern UI"><span>React / Next.js</span><b style="--w:86%"></b></div>
+            <div class="skill-item" data-tip="API development"><span>Node.js / FastAPI</span><b style="--w:82%"></b></div>
+            <div class="skill-item" data-tip="ML models"><span>TensorFlow / PyTorch</span><b style="--w:80%"></b></div>
+            <div class="skill-item" data-tip="Vision models"><span>OpenCV / YOLO</span><b style="--w:84%"></b></div>
+          </div>
+        </div>
+        <div class="skill-category reveal" data-category="Database">
+          <h3><i class="fa-solid fa-database"></i> Database & Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-tip="Relational DB"><span>MySQL / PostgreSQL</span><b style="--w:83%"></b></div>
+            <div class="skill-item" data-tip="Realtime DB"><span>Firebase</span><b style="--w:76%"></b></div>
+            <div class="skill-item" data-tip="Version control"><span>Git / GitHub</span><b style="--w:90%"></b></div>
+            <div class="skill-item" data-tip="Dev environment"><span>Linux / Docker / Figma</span><b style="--w:72%"></b></div>
+          </div>
+        </div>
+      </div>
+      <div class="logo-rail reveal">
+        <div class="logo-track">
+          <span>Python</span><span>React</span><span>Next.js</span><span>TensorFlow</span><span>YOLO</span><span>FastAPI</span><span>Docker</span><span>Firebase</span>
+          <span>Python</span><span>React</span><span>Next.js</span><span>TensorFlow</span><span>YOLO</span><span>FastAPI</span><span>Docker</span><span>Firebase</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="section-head reveal">
+        <p class="kicker">Experience</p>
+        <h2>Timeline belajar, eksperimen, dan target karier.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span>2024</span><h3>University Journey</h3><p>Memperkuat fondasi algoritma, database, jaringan, web, dan software engineering.</p></article>
+        <article class="timeline-item reveal"><span>2025</span><h3>AI & Computer Vision</h3><p>Eksperimen YOLO, OpenCV, model training, evaluasi performa, dan deployment prototype.</p></article>
+        <article class="timeline-item reveal"><span>2026</span><h3>Security & Full Stack</h3><p>Membangun aplikasi web aman, analisis kriptografi AES/RSA, API, dan dashboard data.</p></article>
+        <article class="timeline-item reveal"><span>Next</span><h3>Future Goals</h3><p>Menjadi AI Engineer yang mampu mengirim produk end-to-end dari riset sampai production.</p></article>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-head reveal">
+        <p class="kicker">Services</p>
+        <h2>Layanan yang bisa saya bantu bangun.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="service-card reveal"><i class="fa-solid fa-robot"></i><h3>AI Development</h3><p>Prototype AI, inference flow, automation, dan integrasi model.</p></article>
+        <article class="service-card reveal"><i class="fa-solid fa-eye"></i><h3>Computer Vision</h3><p>Object detection, image processing, dan vision analytics.</p></article>
+        <article class="service-card reveal"><i class="fa-solid fa-code"></i><h3>Web Development</h3><p>Landing page, portfolio, dashboard, dan sistem full stack.</p></article>
+        <article class="service-card reveal"><i class="fa-solid fa-server"></i><h3>API & Backend</h3><p>REST API, database, auth, automation, dan backend architecture.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-head reveal">
+        <p class="kicker">Projects</p>
+        <h2>Project unggulan dengan filter, pencarian, detail case study, dan kartu interaktif.</h2>
+      </div>
+      <div class="toolbar reveal">
+        <label class="search-field"><i class="fa-solid fa-search"></i><input id="projectSearch" type="search" placeholder="Cari project..." /></label>
+        <div class="filter-pills" id="projectFilters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="web">Web</button>
+          <button data-filter="ai">AI</button>
+          <button data-filter="security">Security</button>
+          <button data-filter="vision">Computer Vision</button>
+        </div>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card tilt-card reveal" data-category="web backend" data-title="Pay Easy E-Wallet Website">
+          <div class="project-preview wallet-preview"><span>Pay Easy</span><b>$ 1,280.40</b><small>Secure wallet dashboard</small></div>
+          <div class="project-body"><div class="chip-row"><span>Web</span><span>Backend</span><span>Active</span></div><h3>Pay Easy — E-Wallet Website</h3><p>Dashboard e-wallet modern dengan transaksi, kartu digital, statistik, dan desain fintech premium.</p><div class="stack"><span>HTML</span><span>CSS</span><span>JS</span><span>UI/UX</span></div><div class="project-actions"><button data-project="Pay Easy">Case Study</button><a href="#">GitHub</a><a href="#">Live Demo</a></div></div>
+        </article>
+        <article class="project-card tilt-card reveal" data-category="security web" data-title="AES vs RSA Security Analysis">
+          <div class="project-preview security-preview"><i class="fa-solid fa-lock"></i><span>AES ⇄ RSA</span><small>Encrypted chat analysis</small></div>
+          <div class="project-body"><div class="chip-row"><span>Security</span><span>Research</span><span>Done</span></div><h3>AES vs RSA Security Analysis</h3><p>Analisis keamanan chat terenkripsi berbasis web dengan perbandingan performa dan skenario ancaman.</p><div class="stack"><span>Crypto</span><span>Web</span><span>AES</span><span>RSA</span></div><div class="project-actions"><button data-project="AES vs RSA">Case Study</button><a href="#">GitHub</a><a href="#">Paper</a></div></div>
+        </article>
+        <article class="project-card tilt-card reveal" data-category="ai vision" data-title="Weather Detection Using YOLOv12">
+          <div class="project-preview vision-preview"><i class="fa-solid fa-cloud-sun-rain"></i><span>YOLOv12</span><small>Weather detection model</small></div>
+          <div class="project-body"><div class="chip-row"><span>AI</span><span>Vision</span><span>Prototype</span></div><h3>Weather Detection Using YOLOv12</h3><p>Deteksi kondisi cuaca dari gambar menggunakan pendekatan object detection dan evaluasi model.</p><div class="stack"><span>Python</span><span>YOLO</span><span>OpenCV</span><span>ML</span></div><div class="project-actions"><button data-project="YOLOv12 Weather">Case Study</button><a href="#">GitHub</a><a href="#">Demo</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section certificates" id="certificates">
+      <div class="section-head reveal">
+        <p class="kicker">Certificates</p>
+        <h2>Gallery sertifikat dengan search, filter, dan lightbox preview.</h2>
+      </div>
+      <div class="toolbar reveal">
+        <label class="search-field"><i class="fa-solid fa-search"></i><input id="certSearch" type="search" placeholder="Cari sertifikat..." /></label>
+        <div class="filter-pills" id="certFilters">
+          <button class="active" data-filter="all">All</button><button data-filter="ai">AI</button><button data-filter="web">Web</button><button data-filter="security">Security</button>
+        </div>
+      </div>
+      <div class="cert-grid" id="certGrid">
+        <button class="cert-card reveal" data-category="ai" data-title="Machine Learning Fundamentals"><span>Certificate</span><h3>Machine Learning Fundamentals</h3><p>AI Academy · 2026</p></button>
+        <button class="cert-card reveal" data-category="web" data-title="Full Stack Web Development"><span>Certificate</span><h3>Full Stack Web Development</h3><p>DevLab · 2026</p></button>
+        <button class="cert-card reveal" data-category="security" data-title="Cyber Security Essentials"><span>Certificate</span><h3>Cyber Security Essentials</h3><p>SecureID · 2025</p></button>
+        <button class="cert-card reveal" data-category="ai" data-title="Computer Vision with YOLO"><span>Certificate</span><h3>Computer Vision with YOLO</h3><p>Vision School · 2025</p></button>
+        <button class="cert-card reveal" data-category="web" data-title="Modern UI UX Design"><span>Certificate</span><h3>Modern UI/UX Design</h3><p>Design Studio · 2025</p></button>
+        <button class="cert-card reveal" data-category="security" data-title="Cryptography Basics"><span>Certificate</span><h3>Cryptography Basics</h3><p>Security Lab · 2024</p></button>
+      </div>
+    </section>
+
+    <section class="section achievements" id="achievements">
+      <div class="section-head reveal">
+        <p class="kicker">Achievements</p>
+        <h2>Highlight aktivitas dan pencapaian.</h2>
+      </div>
+      <div class="achievement-grid">
+        <article class="glass-card reveal"><i class="fa-solid fa-trophy"></i><h3>Hackathon Ready</h3><p>Menyiapkan project end-to-end dengan pitch, UI, backend, dan demo.</p></article>
+        <article class="glass-card reveal"><i class="fa-solid fa-flask"></i><h3>Research Mindset</h3><p>Terbiasa membandingkan metode, metrik, performa, dan limitasi sistem.</p></article>
+        <article class="glass-card reveal"><i class="fa-solid fa-chart-line"></i><h3>Growth Tracker</h3><p>Progress belajar dicatat melalui project, repo, sertifikat, dan eksperimen.</p></article>
+      </div>
+    </section>
+
+    <section class="section github" id="github">
+      <div class="section-head reveal">
+        <p class="kicker">GitHub Preview</p>
+        <h2>Statistik developer dummy yang nanti bisa dihubungkan ke GitHub API.</h2>
+      </div>
+      <div class="dashboard-grid reveal">
+        <div class="github-card"><strong>24</strong><span>Repositories</span></div>
+        <div class="github-card"><strong>128</strong><span>Stars</span></div>
+        <div class="github-card"><strong>312</strong><span>Commits</span></div>
+        <div class="chart-card"><canvas id="langChart" width="520" height="220"></canvas></div>
+      </div>
+    </section>
+
+    <section class="section blog" id="blog">
+      <div class="section-head reveal">
+        <p class="kicker">Blog</p>
+        <h2>Catatan teknis singkat dengan search dan reading time.</h2>
+      </div>
+      <label class="search-field blog-search reveal"><i class="fa-solid fa-search"></i><input id="blogSearch" type="search" placeholder="Cari artikel..." /></label>
+      <div class="blog-grid" id="blogGrid">
+        <article class="blog-card reveal" data-title="Membangun Model YOLO untuk Pemula"><span>AI · 4 min read</span><h3>Membangun Model YOLO untuk Pemula</h3><p>Catatan alur dataset, training, evaluasi, dan improvement model.</p></article>
+        <article class="blog-card reveal" data-title="AES dan RSA dalam Aplikasi Chat"><span>Security · 5 min read</span><h3>AES dan RSA dalam Aplikasi Chat</h3><p>Kapan memakai symmetric dan asymmetric encryption secara praktis.</p></article>
+        <article class="blog-card reveal" data-title="Cara Membuat Portfolio Terlihat Premium"><span>UI/UX · 3 min read</span><h3>Cara Membuat Portfolio Terlihat Premium</h3><p>Prinsip visual, spacing, motion, dan micro-interaction.</p></article>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="section-head reveal">
+        <p class="kicker">Testimonials</p>
+        <h2>Kesan kolaborasi dan kerja project.</h2>
+      </div>
+      <div class="testimonial-card reveal" id="testimonialCard">
+        <div class="stars">★★★★★</div>
+        <p>“Bintang cepat memahami kebutuhan, desainnya rapi, dan hasil akhirnya terasa profesional.”</p>
+        <div><strong>Project Partner</strong><span> Web Collaboration</span></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-head reveal">
+        <p class="kicker">Contact</p>
+        <h2>Punya ide project? Mari bikin sesuatu yang keren.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a href="mailto:bintang@example.com"><i class="fa-solid fa-envelope"></i> bintang@example.com</a>
+          <a href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="field"><input name="name" placeholder="Nama" required minlength="2"></div>
+          <div class="field"><input name="email" type="email" placeholder="Email" required></div>
+          <div class="field"><input name="subject" placeholder="Subject" required minlength="3"></div>
+          <div class="field"><textarea name="message" placeholder="Pesan" required minlength="10"></textarea></div>
+          <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><strong>Bintang Ahmad</strong><p>AI · Machine Learning · Cyber Security · Full Stack Web</p></div>
+    <div class="theme-swatches" aria-label="Theme colors">
+      <button data-accent="blue" class="active"></button><button data-accent="violet"></button><button data-accent="emerald"></button>
+    </div>
+    <p>© <span id="year"></span> Bintang Ahmad. Built with precision and a little bit of neon.</p>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" data-close><i class="fa-solid fa-xmark"></i></button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="command" id="commandPalette" aria-hidden="true">
+    <div class="command-box">
+      <div class="command-input"><i class="fa-solid fa-command"></i><input id="commandInput" placeholder="Cari section, project, certificate... (Ctrl + K)" /></div>
+      <div class="command-list" id="commandList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
